@@ -1,0 +1,373 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    height: 75px;
+    background-color: rgb(209, 57, 120);
+
+}
+.nav1 div{
+  min-width: 780px;
+}
+.nav1 img {
+    margin-right: 30px;
+    width: 50px;
+    height: 50px;
+    filter: brightness(0) invert(1);
+
+}
+
+.nav2 {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+    padding: 0px 50px;
+
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+}
+
+.sign {
+    text-transform: uppercase;
+    font-weight: 600;
+    
+}
+
+.login1 {
+    background-color: transparent;
+    font-weight: 600;
+    border: 2px solid black;
+    padding: 0px 10px;
+    border-radius: 5px;
+    transition: 0.1s linear;
+
+
+}
+
+.login1:hover {
+    transform: scale(1.1);
+    background-color: aliceblue;
+}
+
+.login2 {
+    background-color: rgb(209, 57, 120);
+    font-weight: 600;
+    transition: 0.1s linear;
+
+}
+
+.login2:hover {
+    transform: scale(1.1);
+}
+
+.lang {
+    height: 100%;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: rgb(68, 67, 67);
+
+}
+
+.lang p {
+
+    font-weight: 600;
+
+
+}
+
+
+.hero {
+    height: 450px;
+    width: 100%;
+    background-color: rgb(226, 246, 248);
+}
+
+.khana {
+    overflow: hidden;
+    background-image: url(https://images.deliveryhero.io/image/foodpanda/area-page/refresh-hero-area-pk.png);
+    background-size: cover;
+    background-position: right;
+}
+
+.locat{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+    flex-direction: column;
+
+}
+.locat2{
+    display: none;
+}
+
+.search {
+    position: relative;
+
+}
+
+.locatme {
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    right: 30px;
+    bottom: 0px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.locatme i {
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    margin-top: 4px;
+
+}
+
+.searchlocat {
+    width: 100%;
+    height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+    padding: 0 10px 0 0;
+
+}
+
+.searchlocat button {
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.1s linear;
+    white-space: nowrap;
+}
+
+.searchlocat input,
+.searchlocat button {
+    padding: 13px 15px;
+}
+
+.searchlocat button :hover {
+    transform: scale(1.1);
+}
+
+.locat h3 {
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.locat a {
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(39, 37, 37);
+}
+
+
+
+.bear {
+    position: relative;
+}
+
+.bear div {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 70%;
+    background-image: url(https://images.deliveryhero.io/image/foodpanda/corporate/landing_page/illustration_allowancepaupau.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+
+
+
+}
+
+.card-container {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 5px;
+}
+
+.card1 {
+    width: 280px;
+    height: 230px;
+    border: 2px solid rgb(199, 192, 192);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.khanacard {
+    width: 100%;
+    height: 60%;
+    background-image: url(https://cdn-mamafatma.b-cdn.net/wp-content/uploads/2024/01/4-2.jpg);
+    background-size: cover;
+
+}
+
+.cardtext {
+    width: 70%;
+}
+
+.card1 p {
+    color: gray;
+    line-height: 15px;
+    font-size: 13px;
+}
+
+.mainsec {
+    height: 700px;
+    width: 100%;
+}
+
+.second {
+    width: 100%;
+    height: 450px;
+    background-image: url(https://images.deliveryhero.io/image/foodpanda/home-vendor-pk.jpg?width=528&height=337.92);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.mycard {
+    width: 50%;
+    min-width: 200px;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+    padding: 0px 20px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+    border-radius: 20px;
+    position: absolute;
+    top: 250px;
+    left: 60px;
+
+}
+
+.mycard button {
+    font-weight: 600;
+    padding: 10px 10px;
+}
+
+.mycard p {
+
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+#mycard2{
+    height: auto;
+    width: 600px;
+}
+
+.city {
+    height: 280px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMor219uw9OYfuO0FpTY0l-i9L70ill6FIAw&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+    margin: 15px 0;
+
+}
+
+.city button {
+    color: rgb(41, 39, 39);
+    border-radius: 10px;
+    padding: 15px 25px;
+    margin-left: 10px;
+    margin-top: 210px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.download-container {
+    width: 90%;
+    height: 350px;
+    border-radius: 20px;
+    background: linear-gradient(rgba(158, 38, 98, 0.801), rgba(114, 22, 68, 0.801));
+    color: white;
+    display: flex;
+    padding: 0px 20px;
+    margin: 0px auto;
+
+}
+
+.donwtext {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+
+    width: 50%;
+
+
+}
+
+.para {
+
+    width: 450px;
+    font-size: 19px;
+}
+
+.downpic {
+    width: 50%;
+    height: 80px;
+    background-image: url(../assets/download\ button.png);
+    background-size: cover;
+    background-position: center;
+
+}
+
+.textsec {
+    height: auto;
+    width: 100%;
+
+}
+
+.textsec h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.textsec h2 {
+    font-weight: bold;
+    margin-bottom: 30px;
+
+}
+
+.textsec h4 {
+    margin-bottom: 30px;
+
+    font-weight: bold;
+}
+
+.textsec p{
+    margin-bottom: 30px;
+    font-size: 20px;
+    color: rgb(66, 63, 63);
+}
+.textsec ul li{
+    
+    font-size: 20px;
+    color: rgb(66, 63, 63);
+}
+ul{
+    list-style: none;
+}

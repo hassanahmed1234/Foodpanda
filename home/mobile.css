@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+@media only screen and (max-width: 780px) {
+    body{
+        overflow-x: hidden;
+    }
+    .nav2 a {
+        margin: 0px auto;
+    }
+    .hero {
+        width: 100%;
+        height: 250px;
+        justify-content: space-between;
+    }
+
+    .locat {
+        width: 40%;
+    }
+
+    .locat h3 {
+
+        font-size: 25px;
+        font-weight: normal;
+        font-weight: bold;
+    }
+
+    .searchlocat {
+        display: none;
+    }
+
+    .locat p a {
+        display: none;
+
+    }
+
+    .bear {
+        height: 100%;
+        width: 30%;
+    }
+
+    .moblocat {
+        width: 100%;
+        height: auto;
+        padding: 0px 20px ;
+        background-color: white;
+    }
+
+    .locat2 {
+        display: block;
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        gap: 20px;
+        flex-direction: column;
+    }
+
+    .searchlocat2 {
+        width: 100%;
+        height: 110px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        border-radius: 18px;
+        padding-right: 20px;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+
+    }
+
+    .search {
+        position: relative;
+    }
+
+    .locatme {
+        position: absolute;
+        right: 30px;
+        top: 10px;
+    }
+
+    .searchlocat2 button {
+        font-size: 14px;
+        font-weight: 500;
+        padding: 10px 42%;
+        transition: 0.1s linear;
+        white-space: nowrap;
+    }
+
+    .searchlocat2 button :hover {
+        transform: scale(1.1);
+    }
+
+
+
+    .locat2 a {
+        font-size: 20px;
+        font-weight: 600;
+        margin: 10px 0px;
+        color: rgb(39, 37, 37);
+    }
+    .card-container{
+        height: auto;
+    }
+
+    .card1{
+        margin-bottom: 20px;
+    }
+    .mainsec{
+        height: 750px;
+    }
+    .mycard , #mycard2{
+        margin: 0px 10px;
+        left: 0px;
+        width: 95%;
+    }
+    
+
+}

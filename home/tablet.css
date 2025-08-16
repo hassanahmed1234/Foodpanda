@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+@media only screen and (max-width: 999px) {
+
+    .login1,
+    .login2,
+    .lang i,
+    .lang p,
+    .khana {
+        display: none;
+    }
+
+    .nav2 a {
+        margin: 0px auto;
+    }
+
+    .hero {
+        padding-left: 30px;
+    }
+
+    .locat {
+        width: 70%;
+
+    }
+    .locat button{
+                white-space: nowrap;
+
+    }
+
+    .bear {
+        width: 30%;
+    }
+
+    .card-container {
+        height: 600px;
+        flex-wrap: wrap;
+
+    }
+
+    .mycard {
+        width: 60%;
+        height: auto;
+    }
+
+    .download-container {
+        height: 800px;
+        padding-top: 20px;
+        
+    }
+
+    .downtext {
+        width: 100%;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        flex-direction: column;
+
+        
+     
+    }
+
+    .para {
+        text-align: center;
+        width: 100%;
+        font-size: 18px;
+    }
+    .qrcode{
+        display: none;
+    }
+}
